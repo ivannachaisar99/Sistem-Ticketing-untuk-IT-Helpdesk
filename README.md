@@ -1,2 +1,2 @@
-# Sistem-Ticketing-untuk-IT-Helpdesk
+<img width="1330" height="633" alt="image" src="https://github.com/user-attachments/assets/d0a3f597-2500-4f5d-83f1-02f42ec989fa" /># Sistem-Ticketing-untuk-IT-Helpdesk
 Sistem ticketing IT Helpdesk bukan hanya alat administrasi, melainkan strategi untuk meningkatkan produktivitas perusahaan. Dengan sistem yang rapi, tim IT tidak lagi bekerja dalam mode "pemadam kebakaran" yang panik, melainkan bekerja secara terorganisir dan proaktif.
